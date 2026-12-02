@@ -1,0 +1,15 @@
+# Source data (not tracked -- belongs to the CENPAT collaboration)
+Datos/
+*.xlsx
+*.csv
+
+# Script outputs
+plots/
+tables/
+cache/
+
+# R / RStudio housekeeping
+.Rproj.user/
+.Rhistory
+.RData
+*.Rproj

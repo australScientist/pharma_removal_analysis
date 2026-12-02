@@ -12,7 +12,15 @@ stages <- c(
   "04_quantitative_model.R",
   "05_diagnostics.R",
   "06_final_figure.R",
-  "07_censored_model.R"
+  "07_censored_model.R",
+  # Integrative analysis: additional blocks (metals, nutrients, microbiology,
+  # microplastics). 10 uses tables/S4 from 07; 11-13 need cmdstanr.
+  "08_harmonise_blocks.R",
+  "09_mfa_exploratory.R",
+  "10_removal_other_blocks.R",
+  "11_mp_count_model.R",          # ~1 min
+  "12_mp_size_models.R",          # ~10 min
+  "13_mp_point_process.R"         # ~40 min
 )
 
 for (s in stages) {

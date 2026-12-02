@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Pharmaceuticals and anthropogenic particles in a Patagonian WWTP: analysis pipeline"
+type: software
+authors:
+  - family-names: Marconi
+    given-names: Guido
+    affiliation: "Universidad Nacional de Córdoba, Argentina"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/australScientist/pharma_removal_analysis"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-02"
+keywords:
+  - wastewater treatment
+  - pharmaceuticals
+  - microplastics
+  - censored data
+  - multiple factor analysis
+  - Bayesian models
+  - R
+# After the first Zenodo release, add its DOI here:
+# doi: "10.5281/zenodo.XXXXXXX"
